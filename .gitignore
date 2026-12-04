@@ -19,3 +19,8 @@ data/
 # Coverage
 .coverage
 htmlcov/
+
+# location-share (Next.js app)
+location-share/node_modules/
+location-share/.next/
+location-share/.vercel/
